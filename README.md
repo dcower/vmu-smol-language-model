@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **This repository has moved to [](https://github.com/dcower/anachronisms)!**
+> **This repository has moved to [`dcower/anachronisms`](https://github.com/dcower/anachronisms)!**
 >
 > - **Live Interactive Demo:** [https://dcower.com/anachronisms/vmu/smol-language-model/](https://dcower.com/anachronisms/vmu/smol-language-model/)
 > - **Updated Source & ROMs:** [https://github.com/dcower/anachronisms/tree/main/vmu/smol-language-model](https://github.com/dcower/anachronisms/tree/main/vmu/smol-language-model)
