@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **This repository has moved to [](https://github.com/dcower/anachronisms)!**
+>
+> - **Live Interactive Demo:** [https://dcower.com/anachronisms/vmu/smol-language-model/](https://dcower.com/anachronisms/vmu/smol-language-model/)
+> - **Updated Source & ROMs:** [https://github.com/dcower/anachronisms/tree/main/vmu/smol-language-model](https://github.com/dcower/anachronisms/tree/main/vmu/smol-language-model)
+> - **All 17 Retro-ML Exhibits:** [https://dcower.com/anachronisms/](https://dcower.com/anachronisms/)
+>
+> This standalone repo is kept only as a redirect for older links.
+
 # `r/VMU` — A Language Model in 512 Bytes of Dreamcast VMU RAM
 
 **[Try it live in your browser &rarr;](https://dcower.github.io/vmu-smol-language-model/)**
